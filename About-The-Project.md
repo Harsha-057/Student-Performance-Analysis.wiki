@@ -169,10 +169,6 @@ We welcome contributions from the community! To contribute:
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-## Contact
-
-For any questions or suggestions, please contact us at [email@example.com](mailto:email@example.com).
-
 ---
 
 We hope this wiki helps you navigate and contribute to the Student Performance Analysis project. Happy coding!
